@@ -54,8 +54,6 @@ body {
   background-color: var(--bg);
   color: var(--fg);
   font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  
-  /* Cú pháp hiện đại thay thế cho word-wrap */
   overflow-wrap: break-word;
 }
 
@@ -82,7 +80,7 @@ nav a {
   font-weight: 500;
 }
 
-nav a:hover, 
+nav a:hover,
 nav a:focus-visible {
   color: var(--fg);
   text-decoration: underline;
@@ -200,6 +198,13 @@ a:has(img) {
 .page-header {
   text-align: center;
   margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 img {
